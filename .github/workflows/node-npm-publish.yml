@@ -41,7 +41,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Install cross-compilation dependencies (aarch64-unknown-linux-gnu)
         if: matrix.settings.target == 'aarch64-unknown-linux-gnu'
@@ -92,7 +92,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           registry-url: 'https://registry.npmjs.org'
 
       - name: Upgrade npm (trusted publishing requires v11.5.1+)
